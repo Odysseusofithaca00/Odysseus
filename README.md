@@ -7,13 +7,12 @@
 
   <table>
     <tr>
-      <td align="center">Xao</td>
-      <td align="center">or</td>
-      <td align="center">Sammy</td>
-  
-<td align="center">lvl 17</td>
-      <td align="center">he/him · any prns</td>
-      <td align="center">PL · ENG</td>
+     align="center">Xao<
+     align="center">or<
+   align="center">Sammy<
+ align="center">lvl 17<
+      <td align="center">he/him · any prns<
+      <td align="center">PL · ENG<
     </tr>
   </table>
 
