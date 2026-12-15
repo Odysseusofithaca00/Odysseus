@@ -35,17 +35,7 @@
 
   <br><br>
 
-  <details>
-    <summary>more info</summary>
 
-    <br>
-
-    Main acc: <a href="https://github.com/xaoxly">@xaoxly</a>
-
-    My GM nerd mate: <a href="https://github.com/andromakheofthebes">@andromakheofthebes</a> 
-    <a href="https://github.com/singlepalerose">@singlepalerose</a>
-
-    <br><br>
 
   </details>
 
