@@ -29,27 +29,20 @@
 
   <br>
 
-  <a href="YOUR-ATABOOK-LINK">ATABOOK</a>
+  <a href="https://xaoxily.atabook.org/">ATABOOK</a>
   ✧
   <a href="YOUR-STRAWPAGE-LINK">STRAWPAGE</a>
 
   <br><br>
 
   <details>
-    <summary>lovemail</summary>
+    <summary>more info</summary>
 
     <br>
 
     Main acc: <a href="https://github.com/xaoxly">@xaoxly</a>
 
-    <br><br>
-
-    My GM nerd mate:
-
-    <br>
-
-    <a href="https://github.com/andromakheofthebes">@andromakheofthebes</a>
-    <br>
+    My GM nerd mate: <a href="https://github.com/andromakheofthebes">@andromakheofthebes</a> 
     <a href="https://github.com/singlepalerose">@singlepalerose</a>
 
     <br><br>
