@@ -10,9 +10,8 @@
       <td align="center">Xao</td>
       <td align="center">or</td>
       <td align="center">Sammy</td>
-    </tr>
-    <tr>
-      <td align="center">lvl 17</td>
+  
+<td align="center">lvl 17</td>
       <td align="center">he/him · any prns</td>
       <td align="center">PL · ENG</td>
     </tr>
